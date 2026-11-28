@@ -159,21 +159,23 @@ h1, h2, h3, h4, h5, h6 {
   padding: 0.3rem 0.8rem;
 }
 
-/* Grey box with an icon until the real images are added (#17) */
+/* Product photo box: every card keeps the same height (#17) */
 .product-img {
   background-color: var(--vw-background);
   border-radius: 10px;
   height: 160px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 3rem;
-  color: var(--vw-light-blue);
+  overflow: hidden;
+}
+
+/* The photo fills the box and is cropped, so it never covers the text below */
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .product-img-lg {
   height: 260px;
-  font-size: 5rem;
 }
 
 .price {
@@ -281,7 +283,7 @@ footer {
   margin-top: 40px;
 }
 
-footer h5 {
+footer h2 {
   color: white;
   font-weight: 600;
   margin-bottom: 15px;
