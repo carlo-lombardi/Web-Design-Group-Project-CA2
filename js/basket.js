@@ -70,20 +70,20 @@ for (let i = 0; i < addButtons.length; i++) {
 
 // ---------- Basket page (#10) ----------
 
-// Extra details for the basket page: category and price before the discount
+// Extra details for the basket page: category, price before the discount and photo
 const productInfo = {
-  "vitamin-c": { category: "Immunity", oldPrice: 27.00 },
-  "zinc-c": { category: "Immunity", oldPrice: 18.50 },
-  "elderberry": { category: "Immunity", oldPrice: 19.99 },
-  "vitamin-b12": { category: "Energy", oldPrice: 20.00 },
-  "b-complex": { category: "Energy", oldPrice: 25.00 },
-  "iron-c": { category: "Energy", oldPrice: 20.00 },
-  "vitamin-d3": { category: "Bones & Muscles", oldPrice: 25.00 },
-  "calcium-d3": { category: "Bones & Muscles", oldPrice: 22.00 },
-  "magnesium": { category: "Bones & Muscles", oldPrice: 27.70 },
-  "mens-multi": { category: "Multivitamins", oldPrice: 30.00 },
-  "womens-multi": { category: "Multivitamins", oldPrice: 30.00 },
-  "kids-multi": { category: "Multivitamins", oldPrice: 22.00 }
+  "vitamin-c": { category: "Immunity", oldPrice: 27.00, image: "images/vitamin-c-gummies.webp" },
+  "zinc-c": { category: "Immunity", oldPrice: 18.50, image: "images/daily-multivitamins.webp" },
+  "elderberry": { category: "Immunity", oldPrice: 19.99, image: "images/apple-cider-gummies.webp" },
+  "vitamin-b12": { category: "Energy", oldPrice: 20.00, image: "images/collagen.webp" },
+  "b-complex": { category: "Energy", oldPrice: 25.00, image: "images/probiotic.webp" },
+  "iron-c": { category: "Energy", oldPrice: 20.00, image: "images/iron-support.webp" },
+  "vitamin-d3": { category: "Bones & Muscles", oldPrice: 25.00, image: "images/vitamin-d3.webp" },
+  "calcium-d3": { category: "Bones & Muscles", oldPrice: 22.00, image: "images/fish-oil.webp" },
+  "magnesium": { category: "Bones & Muscles", oldPrice: 27.70, image: "images/magnesium.webp" },
+  "mens-multi": { category: "Multivitamins", oldPrice: 30.00, image: "images/omega-3-softgels.webp" },
+  "womens-multi": { category: "Multivitamins", oldPrice: 30.00, image: "images/daily-multivitamins.webp" },
+  "kids-multi": { category: "Multivitamins", oldPrice: 22.00, image: "images/apple-cider-gummies.webp" }
 };
 
 const FREE_DELIVERY_FROM = 40;
@@ -151,7 +151,7 @@ function showBasket() {
 
     html = html +
       '<div class="basket-row">' +
-        '<div class="basket-thumb"><i class="bi bi-capsule"></i></div>' +
+        '<div class="basket-thumb"><img src="' + info.image + '" alt="' + item.name + '"></div>' +
         '<div class="flex-grow-1">' +
           '<span class="tag-category">' + info.category + '</span>' +
           '<h3 class="h6 mt-2 mb-1">' + item.name + '</h3>' +
