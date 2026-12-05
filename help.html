@@ -66,23 +66,32 @@
   <form id="contactForm" novalidate>
     <div class="mb-3">
       <label for="contactName" class="form-label">
-        Full Name
+        Full Name *
       </label>
       <input type="text" class="form-control"
         id="contactName" name="name" required>
+      <div class="invalid-feedback" id="contactName-error"></div>
     </div>
 
     <div class="mb-3">
       <label for="contactEmail" class="form-label">
-        Email Address
+        Email Address *
       </label>
       <input type="email" class="form-control"
         id="contactEmail" name="email" required>
+      <div class="invalid-feedback" id="contactEmail-error"></div>
     </div>
-
+<div class="mb-3">
+  <label for="contactOrderNumber" class="form-label">
+    Order Number (optional)
+  </label>
+  <input type="text" class="form-control"
+    id="contactOrderNumber" name="orderNumber">
+  <div class="invalid-feedback" id="contactOrderNumber-error"></div>
+</div>
     <div class="mb-3">
       <label for="contactSubject" class="form-label">
-        Subject
+        Subject *
       </label>
       <select class="form-select"
         id="contactSubject" name="subject" required>
@@ -92,15 +101,17 @@
         <option value="products">Products</option>
         <option value="other">Other</option>
       </select>
+      <div class="invalid-feedback" id="contactSubject-error"></div>
     </div>
 
     <div class="mb-3">
       <label for="contactMessage" class="form-label">
-        Message
+        Message *
       </label>
       <textarea class="form-control"
         id="contactMessage" name="message"
         rows="5" required></textarea>
+      <div class="invalid-feedback" id="contactMessage-error"></div>
     </div>
 
     <button type="submit" class="btn btn-primary">
