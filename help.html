@@ -82,8 +82,12 @@
         <p>Please contact our support team for help.</p>
       </div>
     </div>
-    <section class="container my-5">
-  <h2>Frequently Asked Questions</h2>
+  </div>
+
+  <!-- #13 FAQ accordion and #14 Contact form: side by side on desktop, stacked on mobile -->
+  <div class="row g-4 align-items-start my-4" id="helpSupportRow">
+    <section class="col-12 col-lg-6" aria-labelledby="faqHeading">
+  <h2 id="faqHeading">Frequently Asked Questions</h2>
 
   <div class="card p-3 mb-3">
     <button type="button" class="btn btn-outline-primary faq-question"
@@ -114,6 +118,94 @@
       We deliver to all 26 counties in Ireland.
     </p>
   </div>
+
+  <div class="card p-3 mb-3">
+    <button type="button" class="btn btn-outline-primary faq-question"
+      aria-expanded="false" aria-controls="faq4">
+      Where is VitaWave based?
+    </button>
+    <p id="faq4" class="mt-3 mb-0" hidden>
+      VitaWave is based in Dublin, Ireland.
+    </p>
+  </div>
+
+  <div class="card p-3 mb-3">
+    <button type="button" class="btn btn-outline-primary faq-question"
+      aria-expanded="false" aria-controls="faq5">
+      What are your opening hours?
+    </button>
+    <p id="faq5" class="mt-3 mb-0" hidden>
+      Monday to Saturday, 8:30 AM to 6 PM.
+    </p>
+  </div>
+</section>
+
+    <section class="col-12 col-lg-6" aria-labelledby="contactHeading">
+  <div class="card p-4">
+  <h2 class="mb-4" id="contactHeading">Contact Us</h2>
+  <p>
+    Have a question? Send us a message using the form below.
+  </p>
+
+  <div id="contactFeedback" class="mb-3" role="status" aria-live="polite"></div>
+
+  <form id="contactForm" novalidate>
+    <div class="mb-3">
+      <label for="contactName" class="form-label">
+        Full Name *
+      </label>
+      <input type="text" class="form-control"
+        id="contactName" name="name" required>
+      <div class="invalid-feedback" id="contactName-error"></div>
+    </div>
+
+    <div class="mb-3">
+      <label for="contactEmail" class="form-label">
+        Email Address *
+      </label>
+      <input type="email" class="form-control"
+        id="contactEmail" name="email" required>
+      <div class="invalid-feedback" id="contactEmail-error"></div>
+    </div>
+<div class="mb-3">
+  <label for="contactOrderNumber" class="form-label">
+    Order Number (optional)
+  </label>
+  <input type="text" class="form-control"
+    id="contactOrderNumber" name="orderNumber">
+  <div class="invalid-feedback" id="contactOrderNumber-error"></div>
+</div>
+    <div class="mb-3">
+      <label for="contactSubject" class="form-label">
+        Subject *
+      </label>
+      <select class="form-select"
+        id="contactSubject" name="subject" required>
+        <option value="">Choose a subject</option>
+        <option value="delivery">Delivery</option>
+        <option value="returns">Returns</option>
+        <option value="products">Products</option>
+        <option value="other">Other</option>
+      </select>
+      <div class="invalid-feedback" id="contactSubject-error"></div>
+    </div>
+
+    <div class="mb-3">
+      <label for="contactMessage" class="form-label">
+        Message *
+      </label>
+      <textarea class="form-control"
+        id="contactMessage" name="message"
+        rows="5" required></textarea>
+      <div class="invalid-feedback" id="contactMessage-error"></div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">
+      Send Message
+    </button>
+
+  </form>
+  </div>
 </section>
   </div>
 
@@ -121,7 +213,7 @@
     <h2 class="h5"><i class="bi bi-headset me-2" aria-hidden="true"></i>Contact Information</h2>
     <p>Location: Dublin, Ireland</p>
     <p>Opening Hours: Monday to Saturday, 8:30 AM - 6 PM</p>
-    <p>For questions, please use our contact form below.</p>
+    <p>For questions, please use our contact form on this page.</p>
   </div>
 <div class="text-center mt-4">
   <img src="images/home-hero.webp"
@@ -131,8 +223,6 @@
 </div>
 </section>
 
-    <!-- #13 FAQ accordion -->
-    <!-- #14 Contact form -->
   </main>
 
   <footer>
